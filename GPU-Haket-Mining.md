@@ -33,4 +33,4 @@
 
 #### For OpenCL (AMD)
 
-`./ethminer -G -P https://localhost:8545`
+`./ethminer -G -P http://localhost:8545`
