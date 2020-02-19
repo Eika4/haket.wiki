@@ -1,0 +1,1 @@
+## [Get Started Testing Haket](https://github.com/Eika4/haket/wiki/Get-Started-Testing-Haket)
