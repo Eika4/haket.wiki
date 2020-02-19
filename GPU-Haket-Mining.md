@@ -13,9 +13,11 @@
 
 ### Console 2: Enable RPC proxy with dopple
 
+`sudo apt update && sudo apt install -y python3`
+
 `cd ~/haket/scripts/dopple/`
 
-`dopple.py ~/.ethereum/geth.ipc http://127.0.0.1:8545`
+`python3 dopple.py ~/.ethereum/geth.ipc http://127.0.0.1:8545`
 
 ### Console 3: Connect ethminer to Haket node
 
