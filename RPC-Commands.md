@@ -16,7 +16,7 @@
 
 `echo '{"jsonrpc":"2.0","method":"eth_getBalance","params":["0x<YOUR-ADDRESS>", "latest"],"id":1}' | nc -U ~/.ethereum/geth.ipc`
 
-### Get The Difficulty Of An Individual Block
+### Get The Total Difficulty (and block difficulty)
 
 `echo '{"jsonrpc":"2.0","method":"eth_getBlockByNumber","params":["0x<BLOCK-NUMBER>", true],"id":1}' | nc -U ~/.ethereum/geth.ipc`
 
