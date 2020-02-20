@@ -7,9 +7,7 @@
 
 ### Console 1: Start the Haket node with mining on
 
-#### TESTING CONFIGURATION
-
-`~/haket/build/aleth/./aleth --no-discovery -m on -t 1 -v 4`
+`~/haket/build/aleth/./aleth -m on -t 1 -v 3`
 
 ### Console 2: Enable RPC proxy with dopple
 
