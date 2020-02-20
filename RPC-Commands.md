@@ -8,6 +8,10 @@
 
 * #### Keep in mind that numbers are in hexadecimal format
 
+### Make sure you have nc installed to use the websocket
+
+`apt install netcat-openbsd`
+
 ### Get Your Haket Account Balance
 
 `echo '{"jsonrpc":"2.0","method":"eth_getBalance","params":["0x<YOUR-ADDRESS>", "latest"],"id":1}' | nc -U ~/.ethereum/geth.ipc`
@@ -24,5 +28,4 @@ Example for checking difficulty of the 125th block mined:
 
 `echo '{"jsonrpc":"2.0","method":"eth_getBlockByNumber","params":["0x7D", true],"id":1}' | nc -U ~/.ethereum/geth.ipc`
 
-#### If everything is working properly, your account balance will equal the sum of the block difficulties
-
+#### If everything is working properly, the account balances (total production) will equal the total difficulty of the network.
