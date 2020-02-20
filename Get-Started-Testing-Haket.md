@@ -29,7 +29,6 @@
 `~/haket/build/aleth-key/./aleth-key new <account_name>`
 
 ### Start the blockchain, and start mining with CPU:
-#### TESTING CONFIGURATION - this config will change once Haket chain is in production
 
 Use all CPU threads for mining:
 
