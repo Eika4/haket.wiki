@@ -16,16 +16,12 @@
 
 `echo '{"jsonrpc":"2.0","method":"eth_getBalance","params":["0x<YOUR-ADDRESS>", "latest"],"id":1}' | nc -U ~/.ethereum/geth.ipc`
 
-### Get The Total Difficulty (and block difficulty)
+### Get The Total Difficulty
 
 `echo '{"jsonrpc":"2.0","method":"eth_getBlockByNumber","params":["0x<BLOCK-NUMBER>", true],"id":1}' | nc -U ~/.ethereum/geth.ipc`
 
-Example for checking difficulty of the first block mined:
+Example for checking block data of the most recent block:
 
-`echo '{"jsonrpc":"2.0","method":"eth_getBlockByNumber","params":["0x01", true],"id":1}' | nc -U ~/.ethereum/geth.ipc`
-
-Example for checking difficulty of the 125th block mined:
-
-`echo '{"jsonrpc":"2.0","method":"eth_getBlockByNumber","params":["0x7D", true],"id":1}' | nc -U ~/.ethereum/geth.ipc`
+`echo '{"jsonrpc":"2.0","method":"eth_getBlockByNumber","params":["latest", true],"id":1}' | nc -U ~/.ethereum/geth.ipc`
 
 #### If everything is working properly, the account balances (total production) will equal the total difficulty of the network.
