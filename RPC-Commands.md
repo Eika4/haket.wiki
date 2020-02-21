@@ -1,6 +1,6 @@
-## Useful RPC Commands For Testing
+## Useful RPC Commands
 
-### When testing you may want to check the block difficulty and compare that to your account balance to verify that block reward = difficulty
+### Verify that block reward = difficulty
 
 * #### Make sure your Haket node is running in a console window
 
@@ -18,9 +18,11 @@
 
 ### Get The Total Difficulty
 
+Check block data from a specific block number:
+
 `echo '{"jsonrpc":"2.0","method":"eth_getBlockByNumber","params":["0x<BLOCK-NUMBER>", true],"id":1}' | nc -U ~/.ethereum/geth.ipc`
 
-Example for checking block data of the most recent block:
+Check block data from the most recent block:
 
 `echo '{"jsonrpc":"2.0","method":"eth_getBlockByNumber","params":["latest", true],"id":1}' | nc -U ~/.ethereum/geth.ipc`
 
