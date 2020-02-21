@@ -8,7 +8,7 @@
 
 * #### Keep in mind that numbers are in hexadecimal format
 
-### Make sure you have nc installed to use the websocket
+### Install netcat to use the websocket
 
 `apt install netcat-openbsd`
 
@@ -24,4 +24,8 @@ Example for checking block data of the most recent block:
 
 `echo '{"jsonrpc":"2.0","method":"eth_getBlockByNumber","params":["latest", true],"id":1}' | nc -U ~/.ethereum/geth.ipc`
 
-#### If everything is working properly, the account balances (total production) will equal the total difficulty of the network.
+#### Total Production == Sum of all account balances
+
+#### Sum of all account balances == Total Difficulty - 17179869184
+
+#### We subtract 17179869184 for the genesis block difficulty, which did not generate a block reward
