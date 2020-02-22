@@ -8,7 +8,7 @@
 
 * #### Keep in mind that numbers are in hexadecimal format
 
-### Install netcat to use the websocket
+### Install netcat to communicate with the unix socket
 
 `apt install netcat-openbsd`
 
