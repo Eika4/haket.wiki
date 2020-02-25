@@ -28,6 +28,4 @@ Check block data from the most recent block:
 
 #### Total Production == Sum of all account balances
 
-#### Sum of all account balances == Total Difficulty - 17179869184
-
-#### We subtract 17179869184 for the genesis block difficulty, which did not generate a block reward
+#### Sum of all account balances == Total Difficulty
