@@ -32,9 +32,9 @@
 
 Use all CPU threads for mining:
 
-`~/haket/build/aleth/./aleth -m on -v 3`
+`~/haket/build/aleth/./aleth -m on -v 2`
 
 Use 6 CPU threads for mining:
 Obviously you can replace '6' with any number you'd like.
 
-`~/haket/build/aleth/./aleth -m on -t 6 -v 3`
+`~/haket/build/aleth/./aleth -m on -t 6 -v 2`
