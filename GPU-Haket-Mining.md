@@ -7,7 +7,7 @@
 
 ### Console 1: Start the Haket node with mining on
 
-`~/haket/build/aleth/./aleth -m on -t 1 -v 3`
+`~/haket/build/aleth/./aleth -m on -t 1 -v 2`
 
 ### Console 2: Enable RPC proxy with dopple
 
@@ -23,10 +23,10 @@
 
 `cd bin`
 
-#### For Cuda (NVIDIA)
+For Cuda (NVIDIA):
 
-`./ethminer -U -P http://localhost:8545`
+`./ethminer -U -P http://127.0.0.1:8545`
 
-#### For OpenCL (AMD)
+For OpenCL (AMD):
 
-`./ethminer -G -P http://localhost:8545`
+`./ethminer -G -P http://127.0.0.1:8545`
