@@ -2,15 +2,7 @@
 
 ### Install Dependencies:
 
-`sudo apt update && sudo apt install -y git curl build-essential libleveldb-dev libmicrohttpd-dev`
-
-### Install Cmake:
-
-`wget https://github.com/Kitware/CMake/releases/download/v3.16.4/cmake-3.16.4-Linux-x86_64.tar.gz`
-
-`tar xfvz cmake-3.16.4-Linux-x86_64.tar.gz`
-
-`sudo cp -r cmake-3.16.4-Linux-x86_64/bin /usr/ && sudo cp -r cmake-3.16.4-Linux-x86_64/share /usr/ && sudo cp -r cmake-3.16.4-Linux-x86_64/doc /usr/share/ && sudo cp -r cmake-3.16.4-Linux-x86_64/man /usr/share/`
+`sudo apt update && sudo apt install -y git curl build-essential libleveldb-dev libmicrohttpd-dev rustc cmake`
 
 ### Download and Compile the Source Code:
 
